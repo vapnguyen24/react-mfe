@@ -1,0 +1,34 @@
+{
+  "name": "mfe-enterprise",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:mfe": "pnpm build:remotes && concurrently -n auth,product,cart,shell -c cyan,green,yellow,magenta \"pnpm --filter=./apps/auth preview\" \"pnpm --filter=./apps/product preview\" \"pnpm --filter=./apps/cart preview\" \"pnpm --filter=./apps/shell dev\"",
+    "build": "turbo run build",
+    "build:remotes": "turbo run build --filter=./apps/auth --filter=./apps/product --filter=./apps/cart",
+    "preview": "turbo run preview --parallel",
+    "preview:remotes": "turbo run preview --filter=./apps/auth --filter=./apps/product --filter=./apps/cart --parallel",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,css}\" --ignore-path .prettierignore",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@typescript-eslint/eslint-plugin": "^8.15.0",
+    "@typescript-eslint/parser": "^8.15.0",
+    "concurrently": "^9.0.0",
+    "eslint": "^9.15.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.14",
+    "prettier": "^3.3.3",
+    "turbo": "^2.3.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}

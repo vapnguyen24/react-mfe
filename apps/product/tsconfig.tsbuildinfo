@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/bootstrap.tsx","./src/main.tsx","./src/features/product/api.ts","./src/features/product/store.ts","./src/features/product/types.ts","./src/pages/productdetailpage.tsx","./src/pages/productlistpage.tsx","./src/routes/productroutes.tsx"],"version":"5.9.3"}

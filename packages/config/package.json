@@ -1,0 +1,10 @@
+{
+  "name": "@mfe/config",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./tailwind": "./tailwind/base.ts",
+    "./typescript/base": "./typescript/base.json",
+    "./eslint": "./eslint/base.js"
+  }
+}
